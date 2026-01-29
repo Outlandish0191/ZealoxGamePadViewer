@@ -1,0 +1,12 @@
+/*BEGIN XBOX SX Controller Styling*/
+
+.custom.disconnected { 
+    background: url(disconnected.png);
+}
+
+.custom.disconnected div {
+    display: none;
+}
+
+
+/*END XBOX SX Controller Styling*/
